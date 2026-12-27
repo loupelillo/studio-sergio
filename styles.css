@@ -306,6 +306,18 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 
 .expertises { padding-top: clamp(80px, 12vw, 180px); }
 
+/* ---------- CAMPAGNE EN UNE SEULE IMAGE ---------- */
+.theme-jaune { --paper: #ecd48f; --ink: #2a1a12; --ink-soft: rgba(42,26,18,.78); --line: rgba(42,26,18,.26); --accent: #9d2430; }
+.solo { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(32px, 5vw, 80px); align-items: end; }
+.solo-img { display: block; overflow: hidden; }
+.solo-img img { width: 100%; height: auto; transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+.solo-img:hover img { transform: scale(1.015); }
+.solo-text { display: grid; gap: 24px; justify-items: start; }
+.solo-text > p { font-size: 18px; max-width: 38ch; }
+.solo-text .solo-line { font-family: var(--serif); font-style: italic; font-size: clamp(40px, 5vw, 80px); line-height: 1; letter-spacing: -.02em; }
+.solo-text .camp-more { margin-top: 8px; }
+@media (max-width: 900px) { .solo { grid-template-columns: 1fr; } }
+
 /* ---------- AUTRES CAMPAGNES ---------- */
 .others { padding-top: 0; }
 .others .works { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 24px; }
